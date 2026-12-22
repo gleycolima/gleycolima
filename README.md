@@ -6,45 +6,40 @@
 />
 
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas  
-💻 Apaixonado por tecnologia, programação e aprendizado contínuo  
-💡 Atualmente aprendendo: Java, JavaScript e lógica de programação  
-🔧 Utilizo Git e GitHub para versionamento e colaboração em projetos
+💻 **Software Developer | Technology Enthusiast**<br>
+Passionate about software development, technology, and creating solutions that make a difference.<br>
+Always learning, improving my skills, and turning ideas into reality.
 
 ---
 
-<h3>
-  <img src="https://media.giphy.com/media/tZIxqCNZhC9YKasYf7/giphy.gif" height="35px" style="vertical-align:middle;">
-  Tecnologias que estou utilizando
-</h3>
 
-![Java](https://img.shields.io/badge/Java-%23F7DB4B?style=flat&logo=java&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-%231572B6?style=flat&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C?style=flat&logo=bootstrap&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-%2300D8FF?style=flat&logo=react&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F1502F?style=flat&logo=git&logoColor=white)
+## 💻 Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
----
+## ⚛️ Frameworks & Libraries
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-<h3> 
-  <img src="https://media.giphy.com/media/mpM654sL8gJumwGmAn/giphy.gif" height="30px" style="vertical-align:middle; margin-right:8px;"> 
-  Ferramentas e IDEs que utilizo 
-</h3>
-  
-![VSCode](https://img.shields.io/badge/VSCode-%23007ACC?style=flat&logo=visual-studio-code&logoColor=white) 
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-%23000000.svg?style=flat&logo=intellij-idea&logoColor=white) 
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat&logo=eclipse&logoColor=white) 
-![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-8034A9?style=flat&logo=github&logoColor=white) 
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E?style=flat&logo=figma&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC?style=flat&logo=canva&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000?style=flat&logo=notion&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7?style=flat&logo=trello&logoColor=white)
+## 🛠️ Tools & IDEs
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub_Desktop-8034A9?style=for-the-badge&logo=github&logoColor=white)
+
+## 🎨 Design & Productivity
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
 
 ---
 
-### 📊 Estatísticas do GitHub
+### 📊 GitHub Statistics
 
 <div style="display: flex; gap: 20px; align-items: center;">
   <a href="https://github.com/gleycolima">
